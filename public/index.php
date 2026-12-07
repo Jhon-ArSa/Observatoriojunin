@@ -3,6 +3,12 @@
 use Illuminate\Foundation\Application;
 use Illuminate\Http\Request;
 
+if (filter_var(getenv('QAWAY_DEMO_MODE'), FILTER_VALIDATE_BOOL)) {
+    require __DIR__.'/../api/index.php';
+
+    return;
+}
+
 define('LARAVEL_START', microtime(true));
 
 // Determine if the application is in maintenance mode...
