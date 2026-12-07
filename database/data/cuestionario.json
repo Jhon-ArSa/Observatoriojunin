@@ -1,0 +1,202 @@
+{
+  "La situación": {
+    "problema": [
+      "¿Qué está pasando, qué te preocupa?",
+      "long"
+    ],
+    "ejemplo": [
+      "¿Puede contarnos algún hecho o ejemplo que demuestre lo que está pasando?",
+      "long"
+    ],
+    "experiencia": [
+      "¿Esto te pasa a ti, lo has visto o alguien te lo contó?",
+      [
+        "La vivo o me afecta directamente",
+        "Represento a personas u organizaciones afectadas",
+        "La he visto o conozco de cerca",
+        "Otra persona me la contó",
+        "La conozco por noticias, informes u otros documentos"
+      ]
+    ]
+  },
+  "Personas afectadas": {
+    "principal": [
+      "¿A quién le está pasando?",
+      [
+        "Una persona que conozco",
+        "Un grupo de personas o una comunidad",
+        "Una organización o institución",
+        "Varias personas u organizaciones",
+        "No lo sé con precisión"
+      ]
+    ],
+    "nombre_grupo": [
+      "¿Quién es? o ¿cómo se llama ese grupo, comunidad u organización?",
+      "text"
+    ],
+    "afectados": [
+      "¿A quiénes afecta lo que está pasando?",
+      [
+        "Ciudadanía en general",
+        "Productores",
+        "Micro y pequeñas empresas",
+        "Empresas medianas o grandes",
+        "Trabajadores",
+        "Entidades públicas",
+        "Asociaciones u organizaciones sociales",
+        "Comunidades campesinas o nativas",
+        "Estudiantes y jóvenes",
+        "Consumidores",
+        "Otros",
+        "No sé"
+      ]
+    ]
+  },
+  "Lugar de la situación": {
+    "provincia": [
+      "¿En qué provincia ocurre esta situación?",
+      "province"
+    ],
+    "distrito": [
+      "¿En qué distrito ocurre la situación?",
+      "district"
+    ],
+    "lugar": [
+      "¿En qué comunidad, barrio, centro poblado o lugar está pasando?",
+      "text"
+    ],
+    "alcance": [
+      "¿En qué lugares ocurre esta situación?",
+      [
+        "Una comunidad, barrio o centro poblado",
+        "Varias localidades de un distrito",
+        "Varios distritos de una provincia",
+        "Varias provincias",
+        "Toda la región Junín",
+        "Una ruta, corredor o zona productiva específica",
+        "No sé hasta dónde afecta"
+      ]
+    ]
+  },
+  "Impacto y cambio esperado": {
+    "impacto": [
+      "¿Por qué te preocupa que esto siga pasando?",
+      "long"
+    ],
+    "urgencia": [
+      "¿Qué tan pronto crees que debería atenderse?",
+      [
+        "Puede esperar",
+        "Urgente",
+        "Muy urgente",
+        "No sé"
+      ]
+    ],
+    "actores": [
+      "¿Quiénes están involucrados y qué hace difícil mejorar las cosas?",
+      "long"
+    ],
+    "cambio": [
+      "¿Qué te gustaría que cambie y quién podría ayudar?",
+      "long"
+    ]
+  },
+  "Perfil de la persona participante": {
+    "edad": [
+      "¿Qué edad tienes?",
+      [
+        "18-29 años",
+        "30-44 años",
+        "45-59 años",
+        "60 años o más",
+        "Prefiero no responder"
+      ]
+    ],
+    "genero": [
+      "¿Con qué género te identificas?",
+      [
+        "Mujer",
+        "Hombre",
+        "Otra identidad",
+        "Prefiero no decir"
+      ]
+    ],
+    "organizacion": [
+      "¿Trabajas por tu cuenta o formas parte de alguna organización?",
+      [
+        "Empresa",
+        "Productor independiente",
+        "Asociación o gremio",
+        "Gobierno regional",
+        "Gobierno local",
+        "Universidad o instituto",
+        "Organización de la sociedad civil",
+        "Profesional independiente",
+        "Otro"
+      ]
+    ],
+    "funcion": [
+      "¿Qué haces en tu trabajo u organización?",
+      [
+        "Representante legal / administrador / gerente",
+        "Productor(a)",
+        "Directivo(a)",
+        "Funcionario(a) público(a)",
+        "Profesional o especialista",
+        "Docente-investigador(a)",
+        "Estudiante de educación superior universitaria",
+        "Estudiante de educación superior técnica",
+        "Otro"
+      ]
+    ],
+    "actividad": [
+      "¿A qué te dedicas?",
+      [
+        "Agricultura y ganadería",
+        "Agroindustria",
+        "Industria y manufactura",
+        "Comercio",
+        "Turismo",
+        "Servicios profesionales",
+        "Transporte-logística",
+        "Construcción",
+        "Minería-energía",
+        "Tecnología y servicios digitales",
+        "Educación",
+        "Otros"
+      ]
+    ],
+    "res_provincia": [
+      "¿En qué provincia vives?",
+      "province"
+    ],
+    "res_distrito": [
+      "¿En qué distrito vives?",
+      "district"
+    ]
+  },
+  "Seguimiento y autorización": {
+    "conversar": [
+      "¿Te gustaría que conversemos para conocer mejor lo que nos contaste?",
+      [
+        "Sí",
+        "No"
+      ]
+    ],
+    "whatsapp": [
+      "Contacto para seguimiento: número de WhatsApp",
+      "tel"
+    ],
+    "email": [
+      "Si desea que lo contactemos, ¿cuál es su correo electrónico?",
+      "email"
+    ],
+    "autoriza": [
+      "¿Autoriza el tratamiento de sus datos personales para las finalidades informadas en este formulario?",
+      [
+        "Sí",
+        "No"
+      ]
+    ]
+  }
+}

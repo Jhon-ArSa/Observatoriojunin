@@ -1,0 +1,9 @@
+@extends('layout')
+@section('title', 'Revisar investigación')
+@section('content')
+<section class="workspace"><p class="eyebrow"><a href="{{ route('admin.research') }}">Solicitudes de investigación</a> / Revisión</p><h1>{{ $record->topic }}</h1><p><span class="badge">{{ $record->status }}</span> · {{ $record->province }}</p>
+<div class="panel"><h2>Información recibida</h2><p><strong>Investigador:</strong> {{ $record->name }} · {{ $record->institution }}</p><p><strong>Territorio:</strong> {{ $record->province }} {{ $record->location }}</p><p><strong>Pregunta:</strong></p><p class="prose">{{ $record->question }}</p><p><strong>Objetivos:</strong></p><p class="prose">{{ $record->objectives }}</p></div>
+@if(in_array($record->status, ['IA no configurada', 'Error de análisis']))<div class="notice">No se generó el borrador. Verifica la configuración y disponibilidad del servicio de IA y vuelve a intentarlo.</div><form method="post" action="{{ route('admin.research.retry', $record->id) }}">@csrf<button>Volver a generar</button></form>@endif
+@if($record->status === 'Pendiente de revisión')<form method="post" action="{{ route('admin.research.approve', $record->id) }}" class="panel stack">@csrf<input type="hidden" name="revision" value="{{ $record->revision }}"><p class="eyebrow">Borrador generado por {{ $record->model }}</p><h2>Revisar y aprobar</h2><p>Corrige el informe antes de entregarlo al investigador.</p><label>Contenido del informe<textarea name="body" rows="20" maxlength="100000" required>{{ old('body', $record->draft) }}</textarea></label><button>Aprobar y habilitar entrega</button></form>@endif
+@if($record->status === 'Aprobada')<div class="panel"><h2>Informe aprobado</h2><p>Fecha de aprobación: {{ $record->approved_at }}</p><div class="prose">{{ $record->approved_report }}</div></div>@endif
+</section>@endsection

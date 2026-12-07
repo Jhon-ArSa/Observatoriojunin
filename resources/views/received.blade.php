@@ -1,0 +1,1 @@
+@extends('layout') @section('title','Inquietud recibida') @section('content')<section class="narrow"><p class="eyebrow">Confirmación de envío</p><h1>Recibimos tu inquietud.</h1><p>Guarda este código para identificarla cuando hables con el equipo.</p><p class="code">{{session('code')}}</p><a href="/">Volver al inicio</a></section>@endsection

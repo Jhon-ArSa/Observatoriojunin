@@ -1,0 +1,35 @@
+.repository-page{padding:3rem 0 5rem}.repository-intro{padding:clamp(2rem,4vw,4rem);background:#073667;color:#fff;border-radius:10px}.repository-intro .eyebrow{color:#ffd181}.repository-intro h1{font:700 clamp(2.8rem,5vw,4.5rem)/1.1 'DM Sans',Arial,sans-serif;letter-spacing:-.04em;margin:.6rem 0}.repository-intro>p:last-child{font-size:1.1rem;max-width:650px;color:#e5eff7}.repository-search{display:grid;grid-template-columns:2fr 1fr auto auto;gap:1rem;align-items:end;background:white;padding:1.5rem;margin:1.5rem 0;border:1px solid #d7e4ef;border-radius:8px}.repository-search button{min-height:47px}.repository-search>a{align-self:center;font-weight:600}.repository-heading{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin:2.5rem 0 1rem}.repository-heading h2{font-size:2rem;margin:0}.repository-heading span{color:#597086}.repository-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.repository-card{display:flex;flex-direction:column;gap:.7rem;background:white;border:1px solid #d9e5ef;border-radius:8px;padding:1.5rem;min-width:0}.repository-card h3{font:700 1.2rem/1.35 'DM Sans',Arial,sans-serif;margin:0;overflow-wrap:anywhere}.repository-card p{margin:0;color:#4d667b}.repository-card .eyebrow{font-size:.75rem;color:#245a82}.repository-author{font-size:.9rem}.repository-card a{font-weight:700;margin-top:auto;padding-top:.8rem}.repository-empty{color:#597086}.repository-pagination{display:flex;align-items:center;gap:1.3rem;justify-content:center;margin-top:2rem}.repository-pagination a{font-weight:700}@media(max-width:900px){.repository-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.repository-search{grid-template-columns:1fr 1fr}}@media(max-width:600px){.repository-page{padding:1.2rem 0 3rem}.repository-grid,.repository-search{grid-template-columns:1fr}.repository-intro{border-radius:0}.repository-pagination{flex-wrap:wrap}}
+
+.repository-public-page main.wrap { width: 100%; max-width: none; padding: 0; }
+.repository-public-page .repository-page { padding: 0; background: #fff; }
+.repository-public-page .repository-intro { padding: clamp(3rem, 5vw, 5rem) clamp(1.25rem, 4vw, 5rem); border-radius: 0; background: linear-gradient(115deg, #075f4e, #0b9979); }
+.repository-public-page .repository-intro .eyebrow { color: #c6f1d9; }
+.repository-public-page .repository-intro h1 { margin: .45rem 0; font-size: clamp(2.7rem, 4vw, 4.2rem); }
+.repository-public-page .repository-intro > p:not(.eyebrow) { color: #e0f4e8; max-width: 700px; }
+.repository-public-page .repository-search { max-width: 1100px; display: grid; grid-template-columns: minmax(0, 2fr) minmax(170px, 1fr) auto auto; gap: .8rem; align-items: end; margin: 2rem 0 0; padding: 1rem; border: 0; border-radius: 10px; background: #fff; box-shadow: 0 12px 32px #003f3424; }
+.repository-public-page .repository-search label span { display: block; color: #385749; font-size: .78rem; font-weight: 700; }
+.repository-public-page .repository-search input, .repository-public-page .repository-search select { min-height: 46px; margin-top: .35rem; }
+.repository-public-page .repository-search button { min-height: 46px; }
+.repository-public-page .repository-search > a { padding: .7rem; color: #006e58; }
+.repository-public-page .repository-content { padding: clamp(2rem, 4vw, 4rem) clamp(1.25rem, 4vw, 5rem) 5rem; }
+.repository-public-page .repository-heading { margin: 0 0 2rem; align-items: end; }
+.repository-public-page .repository-heading h2 { margin: .55rem 0 0; color: #253c30; font: 700 clamp(2rem, 3vw, 3rem)/1.1 'DM Sans', sans-serif; letter-spacing: -.04em; }
+.repository-public-page .repository-heading span { color: #64796c; }
+.repository-public-page .repository-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 1.5rem; }
+.repository-public-page .repository-card { gap: .8rem; padding: 0; border: 0; background: transparent; }
+.repository-public-page .repository-cover { display: flex; flex-direction: column; justify-content: space-between; min-height: 330px; padding: 1.4rem; overflow: hidden; border-radius: 8px; color: #fff; background: linear-gradient(155deg, #0a846b, #143d37); box-shadow: 0 5px 16px #193f2d24; }
+.repository-public-page .repository-card:nth-child(4n+2) .repository-cover { background: linear-gradient(155deg, #235b7a, #17354e); }
+.repository-public-page .repository-card:nth-child(4n+3) .repository-cover { background: linear-gradient(155deg, #be7546, #71472f); }
+.repository-public-page .repository-card:nth-child(4n+4) .repository-cover { background: linear-gradient(155deg, #66866b, #274d40); }
+.repository-public-page .repository-cover-brand { font-size: 1.1rem; font-weight: 700; letter-spacing: -.03em; }
+.repository-public-page .repository-cover-brand small { display: block; margin-top: .15rem; color: #d4ecde; font-size: .6rem; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; }
+.repository-public-page .repository-cover .repository-cover-type { margin: 0 0 .8rem; color: #d8f3df; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.repository-public-page .repository-cover h3 { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 7; color: #fff; font: 700 1.2rem/1.3 'DM Sans', sans-serif; }
+.repository-public-page .repository-cover .repository-cover-territory { margin-top: 1rem; color: #d4ecde; font-size: .8rem; }
+.repository-public-page .repository-cover-footer { padding-top: .8rem; border-top: 1px solid #ffffff50; color: #dcf0e2; font-size: .68rem; }
+.repository-public-page .repository-author { color: #62776b; font-size: .85rem; }
+.repository-public-page .repository-card > a { display: flex; align-items: center; justify-content: space-between; margin: auto 0 0; padding: .8rem 1rem; border-radius: 7px; color: #006c55; background: #e4f3e9; text-decoration: none; }
+.repository-public-page .repository-card > a:hover { background: #d0ead9; }
+.repository-public-page .repository-empty { grid-column: 1 / -1; }
+@media (max-width: 800px) { .repository-public-page .repository-search { grid-template-columns: 1fr 1fr; } .repository-public-page .repository-search-field { grid-column: 1 / -1; } }
+@media (max-width: 480px) { .repository-public-page .repository-search { grid-template-columns: 1fr; } .repository-public-page .repository-search-field { grid-column: auto; } .repository-public-page .repository-cover { min-height: 280px; } }
