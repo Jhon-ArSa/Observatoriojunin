@@ -4,7 +4,7 @@
 @section('content')
 <section class="hero">
     <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="{{ asset('junin-portada.webp') }}" aria-hidden="true" tabindex="-1">
-        <source src="{{ asset('videos/video-fondo.mp4') }}?v={{ filemtime(public_path('videos/video-fondo.mp4')) }}" type="video/mp4">
+        <source src="{{ asset('videos/video-fondo.mp4') }}" type="video/mp4">
     </video>
     <div class="hero-copy">
         <p class="hero-kicker"><span></span> Una voz para nuestro territorio</p>
