@@ -1,8 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "npm run build",
-  "outputDirectory": "public",
+  "buildCommand": "npm run build && node vercel-build.mjs",
+  "outputDirectory": "dist",
   "functions": {
     "api/index.php": {
       "runtime": "vercel-php@0.7.4",
@@ -17,6 +17,13 @@
   "env": {
     "APP_ENV": "production",
     "APP_DEBUG": "false",
+    "QAWAY_DEMO_MODE": "true",
+    "DB_CONNECTION": "sqlite",
+    "DB_DATABASE": "/tmp/qaway/demo.sqlite",
+    "SESSION_DRIVER": "cookie",
+    "CACHE_STORE": "array",
+    "QUEUE_CONNECTION": "sync",
+    "LISTENING_FILES_PATH": "/tmp/qaway/files",
     "APP_CONFIG_CACHE": "/tmp/qaway/config.php",
     "APP_EVENTS_CACHE": "/tmp/qaway/events.php",
     "APP_PACKAGES_CACHE": "/tmp/qaway/packages.php",
